@@ -1,29 +1,155 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#17140f" />
-  <meta name="description" content="Explore ValueNest's growing collection of affiliate offers, including ForexBee's TradingView indicator and the Anti-Looter Kit." />
-  <meta property="og:title" content="ValueNest — Affiliate Offers & Product Overviews" />
-  <meta property="og:description" content="A growing collection of affiliate offers across trading tools, preparedness, and more." />
-  <title>ValueNest — Affiliate Offers &amp; Product Overviews</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="site-home.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d18">
+  <meta name="description" content="An independent overview of Token Supply: prepaid API access for compatible AI coding tools, with usage tracking and published rates.">
+  <title>Token Supply — One balance for your AI coding workflow</title>
+  <style>
+    :root{color-scheme:dark;--bg:#090d18;--panel:#111a2b;--panel2:#0e1727;--text:#f4f7ff;--muted:#a8b3c8;--line:rgba(175,195,230,.16);--cyan:#68e4e0;--violet:#a998ff;--green:#a4f1c2;--max:1160px}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:radial-gradient(ellipse at 82% 4%,rgba(105,92,218,.22),transparent 32rem),radial-gradient(ellipse at 6% 34%,rgba(55,189,190,.12),transparent 30rem),var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    a{color:inherit;text-decoration:none}
+    a:focus-visible{outline:3px solid var(--cyan);outline-offset:4px;border-radius:8px}
+    .wrap{width:min(calc(100% - 40px),var(--max));margin:auto}
+    .nav{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:750;letter-spacing:-.04em;font-size:1.15rem}
+    .brand-mark{width:35px;height:35px;border-radius:12px;background:linear-gradient(135deg,var(--cyan),var(--violet));display:grid;place-items:center;color:#07101b;font-weight:900}
+    .nav-links{display:flex;gap:28px;color:var(--muted);font-size:.92rem}
+    .nav-links a:hover,.text-link:hover{color:var(--cyan)}
+    .button{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 19px;border-radius:12px;font-weight:750;background:linear-gradient(110deg,var(--cyan),#a6f0d0);color:#07131a;box-shadow:0 10px 35px rgba(104,228,224,.13);transition:transform .2s,filter .2s}
+    .button:hover{transform:translateY(-2px);filter:brightness(1.06)}
+    .button.secondary{background:rgba(255,255,255,.04);border:1px solid var(--line);color:var(--text);box-shadow:none}
+    .hero{padding:94px 0 76px;display:grid;grid-template-columns:1.1fr .9fr;gap:54px;align-items:center}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--cyan);font-size:.78rem;text-transform:uppercase;letter-spacing:.16em;font-weight:800}
+    .dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 15px var(--green)}
+    h1{font-size:clamp(2.8rem,6vw,5.25rem);line-height:1.02;letter-spacing:-.065em;margin:20px 0 22px;max-width:760px}
+    .gradient{background:linear-gradient(100deg,#fff 5%,var(--cyan) 48%,var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{font-size:1.13rem;color:var(--muted);max-width:610px;margin:0 0 30px}
+    .actions{display:flex;flex-wrap:wrap;gap:13px}
+    .fine{font-size:.82rem;color:#8290a9;margin-top:18px}
+    .visual{position:relative;min-height:390px;display:grid;place-items:center}
+    .glow{position:absolute;width:310px;height:310px;border-radius:50%;background:linear-gradient(135deg,rgba(104,228,224,.25),rgba(169,152,255,.24));filter:blur(55px)}
+    .console{position:relative;width:min(100%,440px);padding:24px;border:1px solid rgba(176,197,238,.22);border-radius:22px;background:linear-gradient(145deg,rgba(24,37,59,.96),rgba(12,20,35,.96));box-shadow:0 28px 90px rgba(0,0,0,.4);transform:rotate(1deg)}
+    .console-head{display:flex;align-items:center;justify-content:space-between;padding-bottom:18px;border-bottom:1px solid var(--line);font-size:.85rem;color:var(--muted)}
+    .lights{display:flex;gap:6px}.lights i{width:7px;height:7px;border-radius:50%;background:#73809a}
+    .balance{padding:24px 0 18px}.balance small,.metric small{display:block;color:var(--muted);font-size:.8rem}
+    .amount{font-size:2.5rem;font-weight:800;letter-spacing:-.06em;margin-top:4px}
+    .pill{display:inline-block;font-size:.73rem;color:var(--green);background:rgba(164,241,194,.1);border:1px solid rgba(164,241,194,.2);padding:4px 9px;border-radius:99px;margin-left:8px;vertical-align:middle}
+    .bar{height:8px;border-radius:20px;background:#25334a;overflow:hidden;margin:12px 0 22px}.bar span{display:block;width:68%;height:100%;border-radius:20px;background:linear-gradient(90deg,var(--cyan),var(--violet))}
+    .metrics{display:grid;grid-template-columns:1fr 1fr;gap:12px}.metric{padding:14px;border:1px solid var(--line);border-radius:13px;background:rgba(255,255,255,.025)}.metric strong{display:block;font-size:1.1rem;margin-top:5px}
+    .request{margin-top:13px;padding:12px 14px;border-radius:12px;background:rgba(104,228,224,.07);border:1px solid rgba(104,228,224,.15);font: .78rem/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;color:#c5f8f2}
+    section{padding:76px 0}
+    .section-head{max-width:700px;margin-bottom:34px}.kicker{color:var(--violet);font-size:.78rem;text-transform:uppercase;letter-spacing:.16em;font-weight:800}
+    h2{font-size:clamp(2rem,4vw,3.2rem);line-height:1.1;letter-spacing:-.05em;margin:10px 0 14px}
+    .section-head p{color:var(--muted);margin:0}
+    .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .card{padding:25px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,rgba(19,30,49,.92),rgba(12,19,33,.88))}
+    .icon{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:rgba(104,228,224,.1);color:var(--cyan);font-size:1.2rem;margin-bottom:18px}
+    .card h3{margin:0 0 8px;font-size:1.08rem}.card p{margin:0;color:var(--muted);font-size:.94rem}
+    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;counter-reset:step}
+    .step{padding:22px 18px;border-top:1px solid rgba(104,228,224,.45);background:rgba(255,255,255,.025);border-radius:0 0 14px 14px}
+    .step:before{counter-increment:step;content:"0" counter(step);display:block;color:var(--cyan);font:700 .8rem ui-monospace,monospace;margin-bottom:16px}
+    .step h3{font-size:1rem;margin:0 0 7px}.step p{font-size:.9rem;color:var(--muted);margin:0}
+    .clients{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+    .client{padding:9px 14px;border:1px solid var(--line);border-radius:10px;background:rgba(255,255,255,.035);font-size:.9rem;color:#d9e3f5}
+    .callout{display:grid;grid-template-columns:1fr auto;gap:25px;align-items:center;padding:34px;border-radius:22px;border:1px solid rgba(104,228,224,.2);background:linear-gradient(110deg,rgba(104,228,224,.09),rgba(169,152,255,.09))}
+    .callout p{color:var(--muted);margin:8px 0 0;max-width:650px}
+    .faq{display:grid;grid-template-columns:1fr 1fr;gap:14px}.faq .card{padding:22px}
+    .notice{font-size:.85rem;color:#9aa8bf;border:1px solid var(--line);background:rgba(255,255,255,.025);padding:17px 19px;border-radius:13px;margin-top:28px}
+    footer{border-top:1px solid var(--line);padding:28px 0 42px;color:#8794aa;font-size:.84rem}
+    .footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    @media(max-width:850px){.hero{grid-template-columns:1fr;padding-top:68px;gap:25px}.visual{min-height:330px}.grid3{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.nav-links{display:none}}
+    @media(max-width:560px){.wrap{width:min(calc(100% - 30px),var(--max))}.nav{height:70px}.nav>.button{padding:10px 12px;font-size:.83rem}.hero{padding:58px 0 46px}h1{font-size:2.9rem}.visual{min-height:300px}.console{padding:18px}.grid3,.steps,.faq{grid-template-columns:1fr}section{padding:55px 0}.callout{grid-template-columns:1fr;padding:25px}.actions .button{width:100%}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+  </style>
 </head>
 <body>
-  <div class="notice"><div class="wrap notice-inner"><span class="notice-dot"></span><span>Independent affiliate offer overviews</span><span class="notice-right">Seller terms apply to every offer</span></div></div>
-  <header class="header"><div class="wrap header-row"><a class="site-logo" href="/" aria-label="ValueNest home"><img src="/assets/valuenest-logo.webp" alt="ValueNest.life — Affiliate Marketing" /></a><nav aria-label="Main navigation"><a href="#offers">Featured offers</a><a href="#about">About ValueNest</a><a href="#disclosure">Disclosure</a></nav><a class="nav-cta" href="#offers">Explore offers <span aria-hidden="true">↓</span></a></div></header>
-  <main>
-    <section class="hero" id="top" role="img" aria-label="ValueNest.life homepage banner"></section>
-    <section class="offers" id="offers"><div class="wrap"><div class="section-heading"><div><p class="eyebrow"><span></span> FEATURED RIGHT NOW</p><h2>Explore the offers.</h2></div><p>Two independent overviews to start. More categories and products can be added here as ValueNest grows.</p></div><div class="product-grid">
-      <article class="product-card forex-card"><a class="product-image forex-image" href="/forex" aria-label="Explore the ForexBee indicator offer"><span class="image-label">TRADING TOOLS</span><span class="image-mark">MARKET ANALYSIS</span></a><div class="product-copy"><div class="product-meta"><span>TRADINGVIEW · FOREXBEE</span><span class="meta-dot"></span></div><h3>Supply &amp; Demand Indicator</h3><p>A look at ForexBee’s TradingView charting tool, seller-listed alerts, learning resources, and subscription options.</p><div class="product-bottom"><a href="/forex" class="button button-outline">View offer overview <span aria-hidden="true">↗</span></a><span class="product-category">Trading</span></div></div></article>
-      <article class="product-card safety-card"><a class="product-image safety-image" href="/anti-looter-kit.html" aria-label="Explore the Anti-Looter Kit offer"><span class="image-label">HOME PREPAREDNESS</span><span class="image-mark">PRACTICAL GEAR</span></a><div class="product-copy"><div class="product-meta"><span>ANTI-LOOTER KIT</span><span class="meta-dot"></span></div><h3>Anti-Looter Kit</h3><p>A practical overview of the kit’s stated early-warning tools, guides, and merchant-controlled offer details.</p><div class="product-bottom"><a href="/anti-looter-kit.html" class="button button-outline">View offer overview <span aria-hidden="true">↗</span></a><span class="product-category">Preparedness</span></div></div></article>
-    </div><div class="catalog-note"><span class="note-star">✦</span><p><strong>This is the beginning of the catalog.</strong> ValueNest will feature more products over time. Each offer page explains the product in plain language and links to the seller for current pricing, availability, and terms.</p></div></div></section>
-    <section class="about" id="about"><div class="wrap about-inner"><div><p class="eyebrow"><span></span> ABOUT VALUENEST</p><h2>A growing nest<br />of useful finds.</h2></div><div class="about-copy"><p>ValueNest brings different affiliate offers together in one place. Browse the featured products, review the information provided by each seller, and follow through to the merchant only if you want to learn more.</p><p>We aim to keep our overviews clear about what’s included, what terms are seller-controlled, and when a link is an affiliate link.</p><a href="#offers" class="about-link">Back to featured offers <span aria-hidden="true">↑</span></a></div></div></section>
+  <header class="wrap nav">
+    <a class="brand" href="#top" aria-label="Token Supply overview home"><span class="brand-mark">TS</span><span>token<span style="color:var(--cyan)">supply</span></span></a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#benefits">Overview</a><a href="#workflow">How it works</a><a href="#compatibility">Compatibility</a><a href="#faq">FAQ</a>
+    </nav>
+    <a class="button" href="https://token-supply.com/" target="_blank" rel="noopener noreferrer">Visit Token Supply <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="top">
+    <div class="wrap hero">
+      <div>
+        <div class="eyebrow"><span class="dot"></span> A simpler way to manage model API usage</div>
+        <h1>One balance.<br><span class="gradient">Your coding workflow.</span></h1>
+        <p class="lead">Token Supply describes a prepaid API gateway for compatible AI coding tools. Keep the clients you already use, configure an endpoint and API key, then monitor usage against your balance.</p>
+        <div class="actions">
+          <a class="button" href="https://token-supply.com/" target="_blank" rel="noopener noreferrer">Explore the service <span aria-hidden="true">↗</span></a>
+          <a class="button secondary" href="#workflow">See how it works</a>
+        </div>
+        <p class="fine">Independent overview. Check current availability, rates and terms on the provider's website before signing up or adding funds.</p>
+      </div>
+      <div class="visual" aria-label="Illustrative prepaid API usage dashboard">
+        <div class="glow"></div>
+        <div class="console">
+          <div class="console-head"><span>USAGE OVERVIEW</span><span class="lights"><i></i><i></i><i></i></span></div>
+          <div class="balance"><small>Prepaid wallet · illustrative only</small><div class="amount">$24.80 <span class="pill">Balance example</span></div></div>
+          <small style="color:var(--muted)">Monthly usage illustration</small><div class="bar"><span></span></div>
+          <div class="metrics"><div class="metric"><small>Requests</small><strong>1,284</strong></div><div class="metric"><small>Tracked usage</small><strong>Visible</strong></div></div>
+          <div class="request">› request logged<br>› token usage recorded<br>› wallet balance updated</div>
+        </div>
+      </div>
+    </div>
+
+    <section id="benefits">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">The overview</div><h2>Built around the tools you already use.</h2><p>Token Supply presents a single place to manage prepaid API usage across supported coding clients, rather than asking you to replace your entire workflow.</p></div>
+        <div class="grid3">
+          <article class="card"><div class="icon">⌘</div><h3>Keep your preferred client</h3><p>Use a compatible coding agent, SDK or command-line workflow and configure it to use the service's API endpoint.</p></article>
+          <article class="card"><div class="icon">◈</div><h3>Prepaid usage</h3><p>Requests are charged against a wallet balance. The provider says requests stop when the balance cannot cover the estimated cost.</p></article>
+          <article class="card"><div class="icon">↗</div><h3>Usage visibility</h3><p>The service describes per-request usage records and a dashboard for reviewing API consumption.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="workflow" style="background:rgba(255,255,255,.018);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">Getting started</div><h2>Four steps to understand the setup.</h2><p>These are the steps described by Token Supply. Follow the provider's latest documentation for exact configuration values.</p></div>
+        <div class="steps">
+          <article class="step"><h3>Create an account</h3><p>Review the provider's terms and account requirements before registering.</p></article>
+          <article class="step"><h3>Create an API key</h3><p>Generate and protect your key. Never publish it in a website, repository or screenshot.</p></article>
+          <article class="step"><h3>Configure your client</h3><p>Use the endpoint and setup instructions supplied for your chosen compatible tool.</p></article>
+          <article class="step"><h3>Monitor your balance</h3><p>Review usage and rates regularly. Add funds only after checking current pricing and policies.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="compatibility">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">Compatibility</div><h2>Designed for common AI development workflows.</h2><p>The provider lists support for the following clients and interfaces. Compatibility can vary by model, endpoint and client version, so verify the current setup guide.</p>
+          <div class="clients"><span class="client">Codex</span><span class="client">Claude Code</span><span class="client">OpenCode</span><span class="client">Cursor</span><span class="client">OpenAI SDK</span><span class="client">Anthropic SDK</span><span class="client">curl</span><span class="client">Hermes</span></div>
+        </div>
+        <div class="callout">
+          <div><div class="kicker">Check the current details</div><h2 style="font-size:2rem;margin:7px 0">Compare rates before you commit.</h2><p>Model availability, pricing and advertised introductory credits can change. Review the live information and the terms directly with Token Supply.</p></div>
+          <a class="button" href="https://token-supply.com/" target="_blank" rel="noopener noreferrer">View Token Supply <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="notice"><strong>Important:</strong> This page is an independent overview and is not an official Token Supply page or an endorsement by any model provider. Token Supply is a third-party service. Before sending prompts, source code or other data through any API gateway, review its privacy policy, data handling, security practices, model availability, pricing, refund rules and applicable provider terms. Do not send secrets, credentials or confidential information unless you have verified the service is appropriate for that data.</div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">Quick answers</div><h2>Things to check first.</h2></div>
+        <div class="faq">
+          <article class="card"><h3>Is Token Supply a model provider?</h3><p>Its website describes an API gateway that provides access to models through its own endpoint. It is a third-party service, not the official website of the model developers.</p></article>
+          <article class="card"><h3>Do I need to change my coding tool?</h3><p>The provider says compatible clients can keep their existing workflow and use a custom API endpoint and key. Check the setup documentation for your exact client.</p></article>
+          <article class="card"><h3>Are the listed rates guaranteed?</h3><p>No. Rates and model availability can change. Check the live pricing shown by the provider and compare it with the original model provider's terms.</p></article>
+          <article class="card"><h3>What should I review before adding funds?</h3><p>Read the current terms, privacy policy, supported model list, billing rules, refund policy and security documentation. Start cautiously and monitor usage.</p></article>
+        </div>
+      </div>
+    </section>
   </main>
-  <footer class="footer" id="disclosure"><div class="wrap footer-main"><a class="site-logo footer-logo" href="/" aria-label="ValueNest home"><img src="/assets/valuenest-logo.webp" alt="ValueNest.life — Affiliate Marketing" /></a><div class="disclosure-copy"><p class="footer-title">Affiliate disclosure</p><p>Some links on ValueNest are affiliate links. If you buy through one, we may earn a commission at no additional cost to you. Product descriptions, prices, availability, fulfillment, refunds, and support are controlled by the seller. Always review the seller’s current offer and terms before purchasing.</p></div><a href="#offers" class="footer-top-link">Featured offers ↑</a></div><div class="wrap footer-bottom"><span>© <span id="year">2026</span> ValueNest.life · Independent affiliate overviews</span><span>Offers and opinions are not financial advice.</span></div></footer>
+
+  <footer>
+    <div class="wrap footer-row"><span>© <span id="year">2026</span> · Independent Token Supply overview</span><span>Not affiliated with Token Supply or any AI model provider. <a class="text-link" href="https://token-supply.com/" target="_blank" rel="noopener noreferrer">Official website ↗</a></span></div>
+  </footer>
 </body>
 </html>
